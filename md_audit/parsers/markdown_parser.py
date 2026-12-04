@@ -37,9 +37,6 @@ class MarkdownParser:
         'can', 'have', 'has', 'had', 'if', 'when', 'where', 'which', 'who',
     }
 
-    def __init__(self):
-        self.md_parser = markdown.Markdown(extensions=['extra', 'codehilite', 'tables'])
-
     def parse(self, file_path: str) -> ParsedMarkdown:
         """
         解析Markdown文件
@@ -75,8 +72,8 @@ class MarkdownParser:
         # 规范化标题（兼容部分导出场景，如"1. ### Title"被当作列表+H3）
         raw_content = self._normalize_headings(raw_content)
 
-        # 转换为HTML
-        html_content = self.md_parser.convert(raw_content)
+        # 每份文档独立解析，防止批量分析时链接引用和脚注串到其他文件。
+        html_content = markdown.markdown(raw_content, extensions=['extra', 'codehilite', 'tables'])
         soup = BeautifulSoup(html_content, 'html.parser')
 
         # 提取标题（优先从frontmatter，否则从第一个H1）
@@ -116,9 +113,6 @@ class MarkdownParser:
         # 计算字数（支持中英文混合）
         text_content = soup.get_text()
         word_count = self._count_words(text_content)
-
-        # 重置解析器状态以避免状态污染
-        self.md_parser.reset()
 
         return ParsedMarkdown(
             frontmatter=fm,
