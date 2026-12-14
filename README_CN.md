@@ -43,7 +43,7 @@
 
 ```bash
 # 克隆并安装
-git clone https://github.com/JasonRobertDestiny/MD_Audit.git
+git clone https://github.com/calderbuild/MD_Audit.git
 cd MD_Audit
 make install
 
@@ -258,5 +258,5 @@ MIT License - 详见 [LICENSE](LICENSE)
 ---
 
 <p align="center">
-  <a href="https://github.com/JasonRobertDestiny">@JasonRobertDestiny</a>
+  <a href="https://github.com/calderbuild">@calderbuild</a> · <a href="https://calderbuild.github.io/">Calder (Lin Luo)</a>
 </p>

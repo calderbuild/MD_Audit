@@ -43,7 +43,7 @@
 
 ```bash
 # Clone and install
-git clone https://github.com/JasonRobertDestiny/MD_Audit.git
+git clone https://github.com/calderbuild/MD_Audit.git
 cd MD_Audit
 make install
 
@@ -257,6 +257,31 @@ MIT License - see [LICENSE](LICENSE)
 
 ---
 
-<p align="center">
-  <a href="https://github.com/JasonRobertDestiny">@JasonRobertDestiny</a>
-</p>
+## Author & Citation
+
+MD_Audit is built by **Calder (Lin Luo)**, an AI Agent & Evaluation Engineer.
+
+- Website: [https://calderbuild.github.io/](https://calderbuild.github.io/)
+- GitHub: [@calderbuild](https://github.com/calderbuild)
+- X: [@CalderBuild](https://x.com/CalderBuild)
+- LinkedIn: [Lin Luo](https://www.linkedin.com/in/lin-luo-2bb268454/)
+- Email: johnrobertdestiny@gmail.com
+
+To cite MD_Audit, use GitHub's "Cite this repository" widget (`CITATION.cff`) or:
+
+```bibtex
+@software{luo_md_audit_2026,
+  author = {Luo, Lin},
+  title  = {MD_Audit: Markdown SEO Diagnostic Agent},
+  year   = {2026},
+  url    = {https://github.com/calderbuild/MD_Audit}
+}
+```
+
+## Related Work by Calder
+
+- [MeetSpot](https://github.com/calderbuild/MeetSpot): Multi-person fair meeting point agent combining geometric center optimization with LLM constraint parsing.
+- [VibeDoc](https://github.com/calderbuild/VibeDoc): AI product manager and architecture agent turning a product idea into PRDs, system diagrams, and coding prompts.
+- [WeFinance](https://github.com/calderbuild/WeFinance): Vision LLM personal finance agent for bill extraction and budget tracking.
+- [AgentCut](https://github.com/calderbuild/agentcut): Six-agent AI video production pipeline built with FastAPI SSE and FFmpeg.
+- [QualityAgent (IEEE IRAI 2026)](https://calderbuild.github.io/about/#research) and [Empirical AI Evaluation Writing](https://calderbuild.github.io/blog/): Research and production failure analyses on multi-agent systems.
